@@ -1,0 +1,11 @@
+{
+  "name": "read_transcripts",
+  "description": "Retrieve full transcripts for one or more Circleback meetings by their IDs.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "meeting_ids": {
+      "type": "string",
+      "description": "Comma-separated meeting IDs (e.g. \"123,456\")."
+    }
+  }
+}

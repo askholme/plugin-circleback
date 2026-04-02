@@ -1,0 +1,11 @@
+{
+  "name": "search_people",
+  "description": "Search for people/profiles in Circleback by name.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "names": {
+      "type": "string",
+      "description": "Comma-separated names to search for (e.g. \"Alice,Bob\")."
+    }
+  }
+}

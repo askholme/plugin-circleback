@@ -1,0 +1,11 @@
+{
+  "name": "search_companies",
+  "description": "Search for companies or domains in Circleback.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "terms": {
+      "type": "string",
+      "description": "Comma-separated company names or domains to search for."
+    }
+  }
+}

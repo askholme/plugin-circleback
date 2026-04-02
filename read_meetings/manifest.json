@@ -1,0 +1,11 @@
+{
+  "name": "read_meetings",
+  "description": "Read detailed information for one or more Circleback meetings, including notes and action items.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "meeting_ids": {
+      "type": "string",
+      "description": "Comma-separated meeting IDs (e.g. \"123,456\")."
+    }
+  }
+}

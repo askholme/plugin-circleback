@@ -1,0 +1,15 @@
+{
+  "name": "search_emails",
+  "description": "Search emails in Circleback. Supports filters like from:email, to:email, participant:email, before:YYYY-MM-DD, after:YYYY-MM-DD.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "query": {
+      "type": "string",
+      "description": "Search term. Supports filters like from:email, to:email, participant:email, before:YYYY-MM-DD, after:YYYY-MM-DD."
+    },
+    "page": {
+      "type": "integer",
+      "description": "Page index starting at 0."
+    }
+  }
+}

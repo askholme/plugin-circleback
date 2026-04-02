@@ -1,0 +1,11 @@
+{
+  "name": "circleback_auth_callback",
+  "description": "Complete the Circleback OAuth 2.0 PKCE login flow by exchanging the callback URL for access and refresh tokens.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "callback_url": {
+      "type": "string",
+      "description": "The full URL your browser was redirected to after authenticating with Circleback (e.g. http://127.0.0.1:19876/?code=...&state=...)."
+    }
+  }
+}

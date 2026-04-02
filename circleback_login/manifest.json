@@ -1,0 +1,6 @@
+{
+  "name": "circleback_login",
+  "description": "Start the Circleback OAuth 2.0 PKCE login flow. Returns an authorize URL to open in your browser and instructions for completing authentication.",
+  "entrypoint": "run.py",
+  "parameters": {}
+}

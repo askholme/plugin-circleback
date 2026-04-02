@@ -1,0 +1,11 @@
+{
+  "name": "search_transcripts",
+  "description": "Search Circleback meeting transcripts by keyword. Returns matching transcript segments with meeting context.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "query": {
+      "type": "string",
+      "description": "Search term for transcript content."
+    }
+  }
+}

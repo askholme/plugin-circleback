@@ -1,0 +1,19 @@
+{
+  "name": "search_calendar",
+  "description": "Search Circleback calendar events by keyword and/or date range.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "query": {
+      "type": "string",
+      "description": "Description of what to search for."
+    },
+    "start_date": {
+      "type": "string",
+      "description": "Start date in YYYY-MM-DD format."
+    },
+    "end_date": {
+      "type": "string",
+      "description": "End date in YYYY-MM-DD format."
+    }
+  }
+}
